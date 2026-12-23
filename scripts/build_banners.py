@@ -59,7 +59,7 @@ THEMES = {
 
 TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
   <title id="title">Yuxuan Xia — GitHub profile</title>
-  <desc id="desc">Machine learning, perception, embodied intelligence, and cyber-physical systems.</desc>
+  <desc id="desc">Deep learning, reinforcement learning, embodied intelligence, and robot motion planning and control.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="{bg0}"/>
@@ -107,8 +107,8 @@ TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" 
     <text x="68" y="152" fill="{title}" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="700" letter-spacing="-1.4">Yuxuan Xia</text>
     <rect x="74" y="169" width="84" height="4" rx="2" fill="url(#accent)"/>
 
-    <text x="72" y="212" fill="{text}" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="500">Machine learning · perception · embodied intelligence</text>
-    <text x="72" y="243" fill="{text}" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="500">cyber-physical systems · research software</text>
+    <text x="72" y="212" fill="{text}" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="500">Deep learning · reinforcement learning · embodied intelligence</text>
+    <text x="72" y="243" fill="{text}" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="500">robot motion planning and control · research software</text>
     <text x="72" y="278" fill="{muted}" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" letter-spacing="0.25">github.com/xyx-cmd-maker  ·  ORCID 0009-0008-8822-9657</text>
   </g>
 

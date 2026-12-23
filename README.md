@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" alt="Yuxuan Xia — machine learning, perception, embodied intelligence, and cyber-physical systems" width="100%">
+    <img src="assets/banner-light.svg" alt="Yuxuan Xia — deep learning, reinforcement learning, embodied intelligence, and robot motion planning and control" width="100%">
   </picture>
 </p>
 
@@ -14,9 +14,7 @@
 
 ### About
 
-I'm **Yuxuan Xia** (`xyx-cmd-maker`), working across machine learning, perception, and engineering systems. My public work asks what a score actually measures: what a fixed output budget buys in a detector, whether worst-image recall gains survive a held-out test split, and which detector families can see which attacks on a power grid.
-
-I care about rerunnable experiments, honest diagnostics, and small tools that make research workflows less surprising.
+I'm **Yuxuan Xia**, working across deep learning, reinforcement learning, embodied intelligence, and robot motion planning and control.
 
 ### Selected publication
 
