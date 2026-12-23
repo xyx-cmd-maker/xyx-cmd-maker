@@ -9,6 +9,9 @@ file is retained unchanged in this repository.
 
 - the idea of a dynamic GitHub profile with a contribution snake, 3D contribution
   calendar, badges, and GitHub statistics;
+- the idea of an animated typing introduction, reimplemented as an original,
+  self-hosted SVG (`assets/focus-light.svg`, `assets/focus-dark.svg`, built by
+  `scripts/build_focus.py`) rather than the upstream third-party typing image;
 - `.github/workflows/grid-snake.yml`, adapted from the upstream workflow with pinned
   action versions, explicit `contents: write` permission, and a concurrency group;
 - `.github/workflows/profile-3d.yml`, adapted from the upstream workflow with an

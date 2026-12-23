@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="108" viewBox="0 0 1280 108" role="img" aria-labelledby="title desc">
+  <title id="title">Research focus — animated typewriter</title>
+  <desc id="desc">A typewriter cycles through: deep learning; reinforcement learning; embodied intelligence; robot motion planning and control.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0d18"/>
+      <stop offset="0.55" stop-color="#141021"/>
+      <stop offset="1" stop-color="#211021"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff83bd"/>
+      <stop offset="1" stop-color="#b198ff"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff83bd"/>
+      <stop offset="0.55" stop-color="#b198ff"/>
+      <stop offset="1" stop-color="#ff83bd"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff6fae" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#ff6fae" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8a66ff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8a66ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <clipPath id="bgClip">
+      <rect width="1280" height="108" rx="24"/>
+    </clipPath>
+    <clipPath id="reveal-clip-0">
+      <rect x="84" y="40" width="0" height="56">
+        <animate attributeName="width" keyTimes="0;0.003045;0.00609;0.009135;0.012179;0.015224;0.018269;0.021314;0.024359;0.027404;0.030449;0.033494;0.036538;0.039583;0.185096;0.186859;0.188622;0.190385;0.192147;0.19391;0.195673;0.197436;0.199199;0.200962;0.202724;0.204487;0.20625;1" values="0;19.2;38.4;57.6;76.8;96;115.2;134.4;153.6;172.8;192;211.2;230.4;249.6;230.4;211.2;192;172.8;153.6;134.4;115.2;96;76.8;57.6;38.4;19.2;0;0" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal-clip-1">
+      <rect x="84" y="40" width="0" height="56">
+        <animate attributeName="width" keyTimes="0;0.25;0.252557;0.255114;0.25767;0.260227;0.262784;0.265341;0.267898;0.270455;0.273011;0.275568;0.278125;0.280682;0.283239;0.285795;0.288352;0.290909;0.293466;0.296023;0.29858;0.301136;0.303693;0.30625;0.43447;0.435606;0.436742;0.437879;0.439015;0.440152;0.441288;0.442424;0.443561;0.444697;0.445833;0.44697;0.448106;0.449242;0.450379;0.451515;0.452652;0.453788;0.454924;0.456061;0.457197;0.458333;1" values="0;0;19.2;38.4;57.6;76.8;96;115.2;134.4;153.6;172.8;192;211.2;230.4;249.6;268.8;288;307.2;326.4;345.6;364.8;384;403.2;422.4;403.2;384;364.8;345.6;326.4;307.2;288;268.8;249.6;230.4;211.2;192;172.8;153.6;134.4;115.2;96;76.8;57.6;38.4;19.2;0;0" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal-clip-2">
+      <rect x="84" y="40" width="0" height="56">
+        <animate attributeName="width" keyTimes="0;0.5;0.502579;0.505159;0.507738;0.510317;0.512897;0.515476;0.518056;0.520635;0.523214;0.525794;0.528373;0.530952;0.533532;0.536111;0.53869;0.54127;0.543849;0.546429;0.549008;0.551587;0.554167;0.684524;0.685714;0.686905;0.688095;0.689286;0.690476;0.691667;0.692857;0.694048;0.695238;0.696429;0.697619;0.69881;0.7;0.70119;0.702381;0.703571;0.704762;0.705952;0.707143;0.708333;1" values="0;0;19.2;38.4;57.6;76.8;96;115.2;134.4;153.6;172.8;192;211.2;230.4;249.6;268.8;288;307.2;326.4;345.6;364.8;384;403.2;384;364.8;345.6;326.4;307.2;288;268.8;249.6;230.4;211.2;192;172.8;153.6;134.4;115.2;96;76.8;57.6;38.4;19.2;0;0" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal-clip-3">
+      <rect x="84" y="40" width="0" height="56">
+        <animate attributeName="width" keyTimes="0;0.75;0.752399;0.754798;0.757197;0.759596;0.761995;0.764394;0.766793;0.769192;0.771591;0.77399;0.776389;0.778788;0.781187;0.783586;0.785985;0.788384;0.790783;0.793182;0.795581;0.79798;0.800379;0.802778;0.805177;0.807576;0.809975;0.812374;0.814773;0.817172;0.819571;0.82197;0.824369;0.826768;0.829167;0.93851;0.93952;0.94053;0.94154;0.942551;0.943561;0.944571;0.945581;0.946591;0.947601;0.948611;0.949621;0.950631;0.951641;0.952652;0.953662;0.954672;0.955682;0.956692;0.957702;0.958712;0.959722;0.960732;0.961742;0.962753;0.963763;0.964773;0.965783;0.966793;0.967803;0.968813;0.969823;0.970833;1" values="0;0;19.2;38.4;57.6;76.8;96;115.2;134.4;153.6;172.8;192;211.2;230.4;249.6;268.8;288;307.2;326.4;345.6;364.8;384;403.2;422.4;441.6;460.8;480;499.2;518.4;537.6;556.8;576;595.2;614.4;633.6;614.4;595.2;576;556.8;537.6;518.4;499.2;480;460.8;441.6;422.4;403.2;384;364.8;345.6;326.4;307.2;288;268.8;249.6;230.4;211.2;192;172.8;153.6;134.4;115.2;96;76.8;57.6;38.4;19.2;0;0" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <style>
+      .caret { animation: caret-blink 1.05s steps(1, end) infinite; }
+      @keyframes caret-blink { 0%, 49.9% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .breathe { animation: breathe 3.2s ease-in-out infinite; }
+      @keyframes breathe { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+      .flow { animation: flow 2.8s linear infinite; }
+      @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -36; } }
+      .node { animation: node 3.2s ease-in-out infinite; }
+      @keyframes node { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#bgClip)">
+    <rect width="1280" height="108" fill="url(#bg)"/>
+    <rect width="1280" height="108" fill="url(#dots)"/>
+    <circle cx="1080" cy="0" r="180" fill="url(#glowPink)"/>
+    <circle cx="1270" cy="128" r="170" fill="url(#glowViolet)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1278.5" height="106.5" rx="23.25" fill="none" stroke="#ffffff26" stroke-width="1.5"/>
+
+  <g>
+    <circle class="breathe" cx="51" cy="30" r="4" fill="url(#accent)"/>
+    <text x="66" y="34.5" fill="#ff9dce" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.8">RESEARCH FOCUS</text>
+
+    <path d="M48 58 L57 67 L48 76" fill="none" stroke="url(#accent)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g clip-path="url(#reveal-clip-0)">
+      <text x="84" y="82" fill="url(#ink)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="32" font-weight="600" letter-spacing="0" textLength="249.6" lengthAdjust="spacing">Deep learning</text>
+    </g>
+    <g clip-path="url(#reveal-clip-1)">
+      <text x="84" y="82" fill="url(#ink)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="32" font-weight="600" letter-spacing="0" textLength="422.4" lengthAdjust="spacing">Reinforcement learning</text>
+    </g>
+    <g clip-path="url(#reveal-clip-2)">
+      <text x="84" y="82" fill="url(#ink)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="32" font-weight="600" letter-spacing="0" textLength="403.2" lengthAdjust="spacing">Embodied intelligence</text>
+    </g>
+    <g clip-path="url(#reveal-clip-3)">
+      <text x="84" y="82" fill="url(#ink)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="32" font-weight="600" letter-spacing="0" textLength="633.6" lengthAdjust="spacing">Robot motion planning and control</text>
+    </g>
+
+    <rect class="caret" x="84" y="49" width="3.6" height="40" rx="1.8" fill="url(#accent)">
+      <animate attributeName="x" keyTimes="0;0.003045;0.00609;0.009135;0.012179;0.015224;0.018269;0.021314;0.024359;0.027404;0.030449;0.033494;0.036538;0.039583;0.185096;0.186859;0.188622;0.190385;0.192147;0.19391;0.195673;0.197436;0.199199;0.200962;0.202724;0.204487;0.20625;0.252557;0.255114;0.25767;0.260227;0.262784;0.265341;0.267898;0.270455;0.273011;0.275568;0.278125;0.280682;0.283239;0.285795;0.288352;0.290909;0.293466;0.296023;0.29858;0.301136;0.303693;0.30625;0.43447;0.435606;0.436742;0.437879;0.439015;0.440152;0.441288;0.442424;0.443561;0.444697;0.445833;0.44697;0.448106;0.449242;0.450379;0.451515;0.452652;0.453788;0.454924;0.456061;0.457197;0.458333;0.502579;0.505159;0.507738;0.510317;0.512897;0.515476;0.518056;0.520635;0.523214;0.525794;0.528373;0.530952;0.533532;0.536111;0.53869;0.54127;0.543849;0.546429;0.549008;0.551587;0.554167;0.684524;0.685714;0.686905;0.688095;0.689286;0.690476;0.691667;0.692857;0.694048;0.695238;0.696429;0.697619;0.69881;0.7;0.70119;0.702381;0.703571;0.704762;0.705952;0.707143;0.708333;0.752399;0.754798;0.757197;0.759596;0.761995;0.764394;0.766793;0.769192;0.771591;0.77399;0.776389;0.778788;0.781187;0.783586;0.785985;0.788384;0.790783;0.793182;0.795581;0.79798;0.800379;0.802778;0.805177;0.807576;0.809975;0.812374;0.814773;0.817172;0.819571;0.82197;0.824369;0.826768;0.829167;0.93851;0.93952;0.94053;0.94154;0.942551;0.943561;0.944571;0.945581;0.946591;0.947601;0.948611;0.949621;0.950631;0.951641;0.952652;0.953662;0.954672;0.955682;0.956692;0.957702;0.958712;0.959722;0.960732;0.961742;0.962753;0.963763;0.964773;0.965783;0.966793;0.967803;0.968813;0.969823;0.970833;1" values="84;105.2;124.4;143.6;162.8;182;201.2;220.4;239.6;258.8;278;297.2;316.4;335.6;316.4;297.2;278;258.8;239.6;220.4;201.2;182;162.8;143.6;124.4;105.2;84;105.2;124.4;143.6;162.8;182;201.2;220.4;239.6;258.8;278;297.2;316.4;335.6;354.8;374;393.2;412.4;431.6;450.8;470;489.2;508.4;489.2;470;450.8;431.6;412.4;393.2;374;354.8;335.6;316.4;297.2;278;258.8;239.6;220.4;201.2;182;162.8;143.6;124.4;105.2;84;105.2;124.4;143.6;162.8;182;201.2;220.4;239.6;258.8;278;297.2;316.4;335.6;354.8;374;393.2;412.4;431.6;450.8;470;489.2;470;450.8;431.6;412.4;393.2;374;354.8;335.6;316.4;297.2;278;258.8;239.6;220.4;201.2;182;162.8;143.6;124.4;105.2;84;105.2;124.4;143.6;162.8;182;201.2;220.4;239.6;258.8;278;297.2;316.4;335.6;354.8;374;393.2;412.4;431.6;450.8;470;489.2;508.4;527.6;546.8;566;585.2;604.4;623.6;642.8;662;681.2;700.4;719.6;700.4;681.2;662;642.8;623.6;604.4;585.2;566;546.8;527.6;508.4;489.2;470;450.8;431.6;412.4;393.2;374;354.8;335.6;316.4;297.2;278;258.8;239.6;220.4;201.2;182;162.8;143.6;124.4;105.2;84;84" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Animated neural-graph motif -->
+  <g>
+    <g fill="none" stroke="#b198ff" stroke-opacity="0.24" stroke-width="1.4">
+      <path d="M1004 32 Q1041 30 1080 42"/>
+      <path d="M1004 32 Q1041 50 1080 70"/>
+      <path d="M1004 56 Q1041 44 1080 42"/>
+      <path d="M1004 56 Q1041 58 1080 70"/>
+      <path d="M1004 80 Q1041 60 1080 42"/>
+      <path d="M1004 80 Q1041 72 1080 70"/>
+      <path d="M1080 42 Q1118 44 1158 55"/>
+      <path d="M1080 70 Q1118 68 1158 57"/>
+    </g>
+    <g fill="none" stroke="url(#accent)" stroke-opacity="0.72" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="3 9">
+      <path class="flow" d="M1004 32 Q1041 30 1080 42"/>
+      <path class="flow" style="animation-delay:-0.7s" d="M1004 56 Q1041 58 1080 70"/>
+      <path class="flow" style="animation-delay:-1.4s" d="M1004 80 Q1041 60 1080 42"/>
+      <path class="flow" style="animation-delay:-2.1s" d="M1080 42 Q1118 44 1158 55"/>
+      <path class="flow" style="animation-delay:-1.0s" d="M1080 70 Q1118 68 1158 57"/>
+    </g>
+    <g fill="#ff83bd">
+      <circle class="node" cx="1004" cy="32" r="4"/>
+      <circle class="node" style="animation-delay:-1.0s" cx="1004" cy="56" r="4"/>
+      <circle class="node" style="animation-delay:-2.0s" cx="1004" cy="80" r="4"/>
+    </g>
+    <g fill="#b198ff">
+      <circle class="node" style="animation-delay:-0.5s" cx="1080" cy="42" r="4.4"/>
+      <circle class="node" style="animation-delay:-1.5s" cx="1080" cy="70" r="4.4"/>
+    </g>
+    <circle cx="1158" cy="56" r="5.6" fill="url(#accent)"/>
+    <circle cx="1158" cy="56" r="10" fill="none" stroke="#b198ff" stroke-width="1.4" opacity="0">
+      <animate attributeName="r" values="10;23" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;0" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1158" cy="56" r="10" fill="none" stroke="#ff83bd" stroke-width="1.4" opacity="0">
+      <animate attributeName="r" values="10;23" dur="3.2s" begin="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;0" dur="3.2s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
