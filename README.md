@@ -17,7 +17,6 @@
 <p align="center">
   <a href="https://github.com/xyx-cmd-maker"><img src="https://img.shields.io/badge/GitHub-xyx--cmd--maker-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: xyx-cmd-maker"></a>
   <a href="https://orcid.org/0009-0008-8822-9657"><img src="https://img.shields.io/badge/ORCID-0009--0008--8822--9657-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID: 0009-0008-8822-9657"></a>
-  <a href="https://doi.org/10.3390/jimaging12120607"><img src="https://img.shields.io/badge/DOI-10.3390%2Fjimaging12120607-7C3AED?style=for-the-badge&logo=doi&logoColor=white" alt="DOI: 10.3390/jimaging12120607"></a>
 </p>
 
 ### About
