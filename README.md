@@ -1,80 +1,75 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" alt="Yuxuan Xia — deep learning, reinforcement learning, embodied intelligence, and robot motion planning and control" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/orbit.svg#still">
+    <img src="assets/orbit.svg" width="100%" alt="Yuxuan Xia | Robotics and computer vision. A robotic hand holds a miniature sun surrounded by orbiting lights.">
   </picture>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/focus-light.svg">
-    <img src="assets/focus-light.svg" alt="Animated research focus: deep learning, reinforcement learning, embodied intelligence, and robot motion planning and control" width="100%">
-  </picture>
+  <a href="https://orcid.org/0009-0008-8822-9657"><strong>ORCID</strong></a> &nbsp; · &nbsp;
+  <a href="#selected-publication">Publication</a> &nbsp; · &nbsp;
+  <a href="#projects">Projects</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/xyx-cmd-maker"><img src="https://img.shields.io/badge/GitHub-xyx--cmd--maker-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: xyx-cmd-maker"></a>
-  <a href="https://orcid.org/0009-0008-8822-9657"><img src="https://img.shields.io/badge/ORCID-0009--0008--8822--9657-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID: 0009-0008-8822-9657"></a>
-</p>
-
-### About
-
-I'm **Yuxuan Xia**, working across deep learning, reinforcement learning, embodied intelligence, and robot motion planning and control.
+I'm **Yuxuan Xia**. I study how robots see their surroundings and decide how to move. My work in **embodied intelligence** spans deep learning, reinforcement learning, and robot motion planning and control.
 
 ### Selected publication
 
-**Fixed-Budget Reallocation in YOLO Detection: An Oracle Diagnostic of Worst-Image Recall**  
-Yuxuan Xia, Ziming Zeng · *Journal of Imaging* **12**(12), 607 (2026)  
-[doi:10.3390/jimaging12120607](https://doi.org/10.3390/jimaging12120607) · Open access (CC BY 4.0)
+**[Fixed-Budget Reallocation in YOLO Detection: An Oracle Diagnostic of Worst-Image Recall](https://doi.org/10.3390/jimaging12120607)**<br>
+**Yuxuan Xia** and Ziming Zeng · *Journal of Imaging* **12**(12), 607 (2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-Code and derived results are in [`yolo26-output-budget`](https://github.com/xyx-cmd-maker/yolo26-output-budget).
+Can redistributing a fixed number of detection boxes improve worst-image recall? We used ground-truth labels to reallocate boxes offline. Recall improved on the validation set, but the gain disappeared on the held-out test set.
 
-### Selected repositories
+[Code and results →](https://github.com/xyx-cmd-maker/yolo26-output-budget)
 
-| Repository | Focus | What's inside |
-| :-- | :-- | :-- |
-| [`yolo26-output-budget`](https://github.com/xyx-cmd-maker/yolo26-output-budget) | Object detection · evaluation | Code and derived results for the J. Imaging article on fixed-budget reallocation and worst-image recall. |
-| [`YOLO-Extension`](https://github.com/xyx-cmd-maker/YOLO-Extension) | Multi-camera perception | Measurement code and results for object-list gateway capacity in automotive perception. |
-| [`smart-grid-security`](https://github.com/xyx-cmd-maker/smart-grid-security) | Cyber-physical security | False-data-injection detection in power systems: eleven detector implementations, tensor-train embeddings, and IEEE 14/57/118/300-bus cases. |
-| [`Embodied-Intelligence-Survey`](https://github.com/xyx-cmd-maker/Embodied-Intelligence-Survey) | Embodied intelligence | Survey materials on execution semantics and evaluation comparability in robot manipulation — *in preparation*. |
-| [`dsh-web-tune`](https://github.com/xyx-cmd-maker/dsh-web-tune) | Research tooling | DeepSeek Harness profile bundle that pins web-search routing and keeps the shipped search/fetch providers in place. |
-| [`auto-driving`](https://github.com/xyx-cmd-maker/auto-driving) | Autonomous driving | Working research portfolio on OTF-based decision-making for autonomous driving. |
+<a name="projects"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/trajectory.svg#still">
+    <img src="assets/trajectory.svg" width="100%" alt="Selected work. A trajectory crosses a simulated 3D landscape.">
+  </picture>
+</p>
 
-### Toolbox
+**[Robot manipulation](https://github.com/xyx-cmd-maker/Embodied-Intelligence-Survey)** &nbsp; · &nbsp; *Survey in preparation*<br>
+How do differences in the way robots execute commands affect comparisons across studies?
 
-**Research code**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white) ![pandapower](https://img.shields.io/badge/pandapower-0B7285?style=flat-square)
+**[Multi-camera perception](https://github.com/xyx-cmd-maker/YOLO-Extension)**<br>
+How many cameras can a vehicle support before it runs out of bandwidth or processing time?
 
-**Languages and tooling**  
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TeX](https://img.shields.io/badge/TeX-008080?style=flat-square&logo=latex&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-4D6BFE?style=flat-square)
+**[Autonomous driving](https://github.com/xyx-cmd-maker/auto-driving)**<br>
+Closed-loop driving experiments in CARLA that use overtaking frequency to guide decisions.
 
-### GitHub activity
+**[Power grid security](https://github.com/xyx-cmd-maker/smart-grid-security)**<br>
+A comparison of eleven false data injection detectors across four IEEE power grid models.
+
+**[DeepSeek Harness](https://github.com/xyx-cmd-maker/dsh-web-tune)**<br>
+A plugin configuration that keeps search and page fetching with the default providers.
+
+[All repositories →](https://github.com/xyx-cmd-maker?tab=repositories)
+
+---
+
+<details>
+<summary><strong>Toolbox</strong></summary>
+
+**Research** &nbsp; Python · PyTorch · NumPy · SciPy · scikit-learn · pandas · Matplotlib · pandapower
+
+**Development** &nbsp; C · JavaScript · TeX · PowerShell · GitHub Actions · DeepSeek Harness
+
+</details>
+
+<details>
+<summary><strong>GitHub activity</strong> &nbsp; · &nbsp; Snake and 3D calendar</summary>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xyx-cmd-maker/xyx-cmd-maker/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xyx-cmd-maker/xyx-cmd-maker/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/xyx-cmd-maker/xyx-cmd-maker/output/github-contribution-grid-snake.svg" alt="Contribution graph animated with a snake" width="100%">
+    <img src="https://raw.githubusercontent.com/xyx-cmd-maker/xyx-cmd-maker/output/github-contribution-grid-snake.svg" width="100%" alt="A snake traces the contribution history of xyx-cmd-maker">
   </picture>
 </p>
 
-<p align="center">
-  <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D contribution calendar for xyx-cmd-maker" width="100%">
-</p>
+<img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution calendar for xyx-cmd-maker">
 
-<p align="center">
-  <a href="https://github.com/xyx-cmd-maker"><img height="150" src="https://github-readme-stats.vercel.app/api?username=xyx-cmd-maker&show_icons=true&theme=radical&hide_border=true&hide=stars&hide_rank=true" alt="GitHub stats for xyx-cmd-maker"></a>
-  <a href="https://github.com/xyx-cmd-maker?tab=repositories"><img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xyx-cmd-maker&theme=radical&layout=compact&hide_border=true&langs_count=8" alt="Most-used languages on xyx-cmd-maker's GitHub"></a>
-</p>
+</details>
 
-<p align="center">
-  <a href="https://github.com/xyx-cmd-maker?tab=repositories">All repositories →</a>
-</p>
-
----
-
-<p align="center">
-  <sub>Profile layout adapted from <a href="https://github.com/BEPb/BEPb">BEPb/BEPb</a> · <a href="LICENSE">MIT</a> · banner and content customised for <code>xyx-cmd-maker</code>.</sub>
-</p>
+<sub>[xyx-cmd-maker](https://github.com/xyx-cmd-maker) &nbsp; · &nbsp; Adapted from [BEPb/BEPb](https://github.com/BEPb/BEPb) &nbsp; · &nbsp; [MIT](LICENSE)</sub>
