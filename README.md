@@ -7,8 +7,8 @@
 
 <p align="center">
   <a href="https://orcid.org/0009-0008-8822-9657"><strong>ORCID</strong></a> &nbsp; · &nbsp;
-  <a href="#selected-publication">Publication</a> &nbsp; · &nbsp;
-  <a href="#projects">Projects</a>
+  <a href="#user-content-selected-publication">Publication</a> &nbsp; · &nbsp;
+  <a href="#user-content-projects">Projects</a>
 </p>
 
 I'm **Yuxuan Xia**. I study how robots see their surroundings and decide how to move. My work in **embodied intelligence** spans deep learning, reinforcement learning, and robot motion planning and control.
