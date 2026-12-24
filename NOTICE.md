@@ -8,9 +8,10 @@ file is retained unchanged in this repository.
 ## Profile design
 
 - The text and research links describe Yuxuan Xia (`xyx-cmd-maker`).
-- `assets/orbit.svg` combines a robotic hand illustration generated with OpenAI's
-  image generation tool and animated orbits. `assets/trajectory.svg` shows a path across a synthetic landscape.
-  Both illustrations are conceptual and do not depict experimental results.
+- OpenAI's image generation tool produced the five-fingered robotic hand and
+  rover landscapes. The SVGs add orbiting lights in `assets/orbit.svg` and a
+  character-by-character title and illuminated route in `assets/trajectory.svg`.
+  Both scenes are conceptual illustrations.
 - The lettering uses outlines set in Manrope (© 2019 The Manrope Project Authors)
   and IBM Plex Mono (© 2017 IBM Corp.). Both fonts use the
   [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).

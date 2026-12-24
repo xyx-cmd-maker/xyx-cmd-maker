@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/orbit.svg#still">
-    <img src="assets/orbit.svg" width="100%" alt="Yuxuan Xia | Robotics and computer vision. A robotic hand holds a miniature sun surrounded by orbiting lights.">
+    <img src="assets/orbit.svg" width="100%" alt="Yuxuan Xia | Robotics and computer vision. A five-fingered robotic hand cradles a miniature sun above a planet.">
   </picture>
 </p>
 
@@ -26,7 +26,7 @@ Can redistributing a fixed number of detection boxes improve worst-image recall?
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/trajectory.svg#still">
-    <img src="assets/trajectory.svg" width="100%" alt="Selected work. A trajectory crosses a simulated 3D landscape.">
+    <img src="assets/trajectory.svg" width="100%" alt="Selected work. A rover overlooks a glowing route through a mountain range beneath an eclipsed planet.">
   </picture>
 </p>
 
@@ -49,17 +49,13 @@ A plugin configuration that keeps search and page fetching with the default prov
 
 ---
 
-<details>
-<summary><strong>Toolbox</strong></summary>
+### Toolbox
 
 **Research** &nbsp; Python · PyTorch · NumPy · SciPy · scikit-learn · pandas · Matplotlib · pandapower
 
 **Development** &nbsp; C · JavaScript · TeX · PowerShell · GitHub Actions · DeepSeek Harness
 
-</details>
-
-<details>
-<summary><strong>GitHub activity</strong> &nbsp; · &nbsp; Snake and 3D calendar</summary>
+### GitHub activity
 
 <p align="center">
   <picture>
@@ -68,8 +64,12 @@ A plugin configuration that keeps search and page fetching with the default prov
   </picture>
 </p>
 
-<img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution calendar for xyx-cmd-maker">
-
-</details>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="profile-3d-contrib/profile-green.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
+    <img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution calendar for xyx-cmd-maker">
+  </picture>
+</p>
 
 <sub>[xyx-cmd-maker](https://github.com/xyx-cmd-maker) &nbsp; · &nbsp; Adapted from [BEPb/BEPb](https://github.com/BEPb/BEPb) &nbsp; · &nbsp; [MIT](LICENSE)</sub>
