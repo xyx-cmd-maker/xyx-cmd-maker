@@ -26,7 +26,7 @@ Can redistributing a fixed number of detection boxes improve worst-image recall?
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/trajectory.svg#still">
-    <img src="assets/trajectory.svg" width="100%" alt="Selected work. A rover overlooks a glowing route through a mountain range beneath an eclipsed planet.">
+    <img src="assets/trajectory.svg" width="100%" alt="Selected work. Repository names appear one by one above a rover’s trail during an eclipse.">
   </picture>
 </p>
 

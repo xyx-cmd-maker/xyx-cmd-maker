@@ -1,0 +1,53 @@
+name: Refresh selected work
+
+on:
+  schedule:
+    - cron: "23 3,15 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/selected-work.yml
+      - scripts/selected_work.py
+      - scripts/selected_repos.py
+      - tests/test_selected*.py
+
+jobs:
+  refresh:
+    if: github.repository == 'xyx-cmd-maker/xyx-cmd-maker' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: selected-work
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: main
+      - name: Test selection and rendering
+        run: python3 -B -m unittest discover -s tests -p 'test_selected*.py'
+      - name: Refresh the artwork
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B -m scripts.selected_work
+      - name: Publish changed artwork
+        shell: bash
+        run: |
+          test -s assets/trajectory.svg
+          if git diff --quiet HEAD -- assets/trajectory.svg; then
+            echo "Artwork unchanged"
+            exit 0
+          fi
+
+          git fetch --no-tags origin main
+          if [[ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]]; then
+            echo "main changed during generation. The next run will refresh the artwork."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --only -m "chore: refresh selected work" -- assets/trajectory.svg
+          git push origin HEAD:main

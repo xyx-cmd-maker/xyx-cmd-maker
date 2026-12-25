@@ -10,15 +10,36 @@ file is retained unchanged in this repository.
 - The text and research links describe Yuxuan Xia (`xyx-cmd-maker`).
 - OpenAI's image generation tool produced the five-fingered robotic hand and
   rover landscapes. The SVGs add orbiting lights in `assets/orbit.svg` and a
-  character-by-character title and illuminated route in `assets/trajectory.svg`.
+  typewriter sequence and illuminated route in `assets/trajectory.svg`.
   Both scenes are conceptual illustrations.
-- The lettering uses outlines set in Manrope (© 2019 The Manrope Project Authors)
+- The headings use outlines set in Manrope (© 2019 The Manrope Project Authors)
   and IBM Plex Mono (© 2017 IBM Corp.). Both fonts use the
   [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
   The images contain no font files, external font requests, scripts or tracking resources.
 - The earlier banner, avatar, animated typing strip and their build scripts remain
   in the repository for reference. The current README uses text in place of badge
   rows and omits third-party statistics cards.
+
+## Selected work
+
+[Refresh selected work](.github/workflows/selected-work.yml) checks public projects
+at 03:23 and 15:23 UTC each day. It can also be run manually from Actions.
+Only the animation is updated. The project descriptions in the README are edited by hand.
+
+- The five featured projects keep their order by repository ID, even after a rename.
+  The publication has its own section.
+- Other projects appear newest first after the initial five once GitHub detects a
+  primary language, the default branch has at least five commits, and its root
+  `README.md` is at least 1 KiB. The spellings `readme.md`, `Readme.md` and
+  `README.MD` also count.
+- Add the `selected-work` topic to bypass those three thresholds. The `no-showcase`
+  topic always hides a project. Only public, nonempty, original projects owned by
+  this account are eligible. Forks, mirrors, templates, archived or disabled
+  projects, profile repositories and names suggesting anonymous review are excluded.
+
+To preview locally, authenticate the GitHub CLI and run
+`python3 -m scripts.selected_work` from this repository. The script replaces only
+the marked section in `assets/trajectory.svg`. The surrounding illustration is its template.
 
 ## Adapted workflows
 
