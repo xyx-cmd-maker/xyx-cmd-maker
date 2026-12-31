@@ -157,111 +157,100 @@
     <g class="key" data-glyph="." style="--key:k13"><circle cx="947.6" cy="307" r="12.5" fill="url(#melt)" opacity="1"/></g>
   </g>
   <!-- BEGIN selected work -->
-  <desc id="desc">A rover surveys a glowing trail during an eclipse. Featured repositories include Embodied-Intelligence-Survey, YOLO-Extension, auto-driving, smart-grid-security, dsh-web-tune.</desc>
+  <desc id="desc">A rover surveys a glowing trail during an eclipse. Featured repositories include Embodied-Intelligence-Survey, YOLO-Extension, smart-grid-security, dsh-web-tune.</desc>
   <style>
-    #still {--cycle:22370ms;--lift:-66px}
-    @keyframes k0 {0%,100% {opacity:0} 0.715244% {opacity:1} 97.720161% {opacity:0}}
-    @keyframes k1 {0%,100% {opacity:0} 1.229325% {opacity:1} 97.429593% {opacity:0}}
-    @keyframes k2 {0%,100% {opacity:0} 1.698704% {opacity:1} 97.139025% {opacity:0}}
-    @keyframes k3 {0%,100% {opacity:0} 2.145731% {opacity:1} 96.848458% {opacity:0}}
-    @keyframes k4 {0%,100% {opacity:0} 2.659812% {opacity:1} 96.55789% {opacity:0}}
-    @keyframes k5 {0%,100% {opacity:0} 3.084488% {opacity:1} 96.267322% {opacity:0}}
-    @keyframes k6 {0%,100% {opacity:0} 3.531515% {opacity:1} 95.976755% {opacity:0}}
-    @keyframes k7 {0%,100% {opacity:0} 3.978543% {opacity:1} 95.686187% {opacity:0}}
-    @keyframes k8 {0%,100% {opacity:0} 4.738489% {opacity:1} 95.395619% {opacity:0}}
-    @keyframes k9 {0%,100% {opacity:0} 5.40903% {opacity:1} 95.105051% {opacity:0}}
-    @keyframes k10 {0%,100% {opacity:0} 5.90076% {opacity:1} 94.814484% {opacity:0}}
-    @keyframes k11 {0%,100% {opacity:0} 6.347787% {opacity:1} 94.523916% {opacity:0}}
-    @keyframes k12 {0%,100% {opacity:0} 6.839517% {opacity:1} 94.233348% {opacity:0}}
-    @keyframes k13 {0%,100% {opacity:0} 7.554761% {opacity:1} 93.942781% {opacity:0}}
-    @keyframes prompt {0%,100% {opacity:0} 8.538221% {opacity:1} 93.652213% {opacity:0}}
+    #still {--cycle:19155ms;--lift:-66px}
+    @keyframes k0 {0%,100% {opacity:0} 0.835291% {opacity:1} 97.33751% {opacity:0}}
+    @keyframes k1 {0%,100% {opacity:0} 1.435656% {opacity:1} 96.998173% {opacity:0}}
+    @keyframes k2 {0%,100% {opacity:0} 1.983816% {opacity:1} 96.658836% {opacity:0}}
+    @keyframes k3 {0%,100% {opacity:0} 2.505873% {opacity:1} 96.319499% {opacity:0}}
+    @keyframes k4 {0%,100% {opacity:0} 3.106239% {opacity:1} 95.980162% {opacity:0}}
+    @keyframes k5 {0%,100% {opacity:0} 3.602193% {opacity:1} 95.640825% {opacity:0}}
+    @keyframes k6 {0%,100% {opacity:0} 4.12425% {opacity:1} 95.301488% {opacity:0}}
+    @keyframes k7 {0%,100% {opacity:0} 4.646306% {opacity:1} 94.962151% {opacity:0}}
+    @keyframes k8 {0%,100% {opacity:0} 5.533803% {opacity:1} 94.622814% {opacity:0}}
+    @keyframes k9 {0%,100% {opacity:0} 6.316889% {opacity:1} 94.283477% {opacity:0}}
+    @keyframes k10 {0%,100% {opacity:0} 6.891151% {opacity:1} 93.94414% {opacity:0}}
+    @keyframes k11 {0%,100% {opacity:0} 7.413208% {opacity:1} 93.604803% {opacity:0}}
+    @keyframes k12 {0%,100% {opacity:0} 7.987471% {opacity:1} 93.265466% {opacity:0}}
+    @keyframes k13 {0%,100% {opacity:0} 8.822762% {opacity:1} 92.926129% {opacity:0}}
+    @keyframes prompt {0%,100% {opacity:0} 9.971287% {opacity:1} 92.586792% {opacity:0}}
     @keyframes row0_0 {
       0%,100% {transform:translateX(-1064px)}
-      8.940545% {transform:translateX(-1064px);animation-timing-function:steps(28,end)}
-      17.201609% {transform:translateX(0)}
-      25.677246% {transform:translateX(0);animation-timing-function:steps(28,end)}
-      30.308449% {transform:translateX(-1064px)}
+      10.441138% {transform:translateX(-1064px);animation-timing-function:steps(28,end)}
+      20.08875% {transform:translateX(0)}
+      29.986949% {transform:translateX(0);animation-timing-function:steps(28,end)}
+      35.395458% {transform:translateX(-1064px)}
     }
     @keyframes row1_0 {
       0%,100% {transform:translateX(-532px)}
-      31.537774% {transform:translateX(-532px);animation-timing-function:steps(14,end)}
-      35.668306% {transform:translateX(0)}
-      43.392937% {transform:translateX(0);animation-timing-function:steps(14,end)}
-      45.708538% {transform:translateX(-532px)}
+      36.831115% {transform:translateX(-532px);animation-timing-function:steps(14,end)}
+      41.65492% {transform:translateX(0)}
+      50.676064% {transform:translateX(0);animation-timing-function:steps(14,end)}
+      53.380318% {transform:translateX(-532px)}
     }
     @keyframes row2_0 {
-      0%,100% {transform:translateX(-456px)}
-      46.937863% {transform:translateX(-456px);animation-timing-function:steps(12,end)}
-      50.478319% {transform:translateX(0)}
-      58.095664% {transform:translateX(0);animation-timing-function:steps(12,end)}
-      60.080465% {transform:translateX(-456px)}
+      0%,100% {transform:translateX(-722px)}
+      54.815975% {transform:translateX(-722px);animation-timing-function:steps(19,end)}
+      61.362569% {transform:translateX(0)}
+      70.696946% {transform:translateX(0);animation-timing-function:steps(19,end)}
+      74.367006% {transform:translateX(-722px)}
     }
     @keyframes row3_0 {
-      0%,100% {transform:translateX(-722px)}
-      61.30979% {transform:translateX(-722px);animation-timing-function:steps(19,end)}
-      66.915512% {transform:translateX(0)}
-      74.908359% {transform:translateX(0);animation-timing-function:steps(19,end)}
-      78.050961% {transform:translateX(-722px)}
-    }
-    @keyframes row4_0 {
       0%,100% {transform:translateX(-456px)}
-      79.280286% {transform:translateX(-456px);animation-timing-function:steps(12,end)}
-      82.820742% {transform:translateX(0)}
-      90.438087% {transform:translateX(0);animation-timing-function:steps(12,end)}
-      92.422888% {transform:translateX(-456px)}
+      75.802662% {transform:translateX(-456px);animation-timing-function:steps(12,end)}
+      79.937353% {transform:translateX(0)}
+      88.833203% {transform:translateX(0);animation-timing-function:steps(12,end)}
+      91.151135% {transform:translateX(-456px)}
     }
     @keyframes write {
       0% {transform:translate(90px,253px) scale(1)}
-      0.715244% {transform:translate(177.9px,253px) scale(1)}
-      1.229325% {transform:translate(251.6px,253px) scale(1)}
-      1.698704% {transform:translate(282.3px,253px) scale(1)}
-      2.145731% {transform:translate(356px,253px) scale(1)}
-      2.659812% {transform:translate(426.2px,253px) scale(1)}
-      3.084488% {transform:translate(473.8px,253px) scale(1)}
-      3.531515% {transform:translate(547.5px,253px) scale(1)}
-      3.978543% {transform:translate(623.2px,253px) scale(1)}
-      4.738489% {transform:translate(643.7px,253px) scale(1)}
-      5.40903% {transform:translate(741.3px,253px) scale(1)}
-      5.90076% {transform:translate(817.1px,253px) scale(1)}
-      6.347787% {transform:translate(863.6px,253px) scale(1)}
-      6.839517% {transform:translate(928.6px,253px) scale(1)}
-      7.554761% {transform:translate(971.6px,253px) scale(1)}
-      8.538221% {transform:translate(148px,362px) scale(0.53)}
-      8.940545% {transform:translate(148px,362px) scale(0.528);animation-timing-function:steps(28,end)}
-      17.201609% {transform:translate(1212px,362px) scale(0.528)}
-      25.677246% {transform:translate(1212px,362px) scale(0.528);animation-timing-function:steps(28,end)}
-      30.308449% {transform:translate(148px,362px) scale(0.528)}
-      31.537774% {transform:translate(148px,362px) scale(0.528);animation-timing-function:steps(14,end)}
-      35.668306% {transform:translate(680px,362px) scale(0.528)}
-      43.392937% {transform:translate(680px,362px) scale(0.528);animation-timing-function:steps(14,end)}
-      45.708538% {transform:translate(148px,362px) scale(0.528)}
-      46.937863% {transform:translate(148px,362px) scale(0.528);animation-timing-function:steps(12,end)}
-      50.478319% {transform:translate(604px,362px) scale(0.528)}
-      58.095664% {transform:translate(604px,362px) scale(0.528);animation-timing-function:steps(12,end)}
-      60.080465% {transform:translate(148px,362px) scale(0.528)}
-      61.30979% {transform:translate(148px,362px) scale(0.528);animation-timing-function:steps(19,end)}
-      66.915512% {transform:translate(870px,362px) scale(0.528)}
-      74.908359% {transform:translate(870px,362px) scale(0.528);animation-timing-function:steps(19,end)}
-      78.050961% {transform:translate(148px,362px) scale(0.528)}
-      79.280286% {transform:translate(148px,362px) scale(0.528);animation-timing-function:steps(12,end)}
-      82.820742% {transform:translate(604px,362px) scale(0.528)}
-      90.438087% {transform:translate(604px,362px) scale(0.528);animation-timing-function:steps(12,end)}
-      92.422888% {transform:translate(148px,362px) scale(0.528)}
-      93.652213% {transform:translate(971.6px,253px) scale(1)}
-      93.942781% {transform:translate(928.6px,253px) scale(1)}
-      94.233348% {transform:translate(863.6px,253px) scale(1)}
-      94.523916% {transform:translate(817.1px,253px) scale(1)}
-      94.814484% {transform:translate(741.3px,253px) scale(1)}
-      95.105051% {transform:translate(643.7px,253px) scale(1)}
-      95.395619% {transform:translate(623.2px,253px) scale(1)}
-      95.686187% {transform:translate(547.5px,253px) scale(1)}
-      95.976755% {transform:translate(473.8px,253px) scale(1)}
-      96.267322% {transform:translate(426.2px,253px) scale(1)}
-      96.55789% {transform:translate(356px,253px) scale(1)}
-      96.848458% {transform:translate(282.3px,253px) scale(1)}
-      97.139025% {transform:translate(251.6px,253px) scale(1)}
-      97.429593% {transform:translate(177.9px,253px) scale(1)}
-      97.720161% {transform:translate(90px,253px) scale(1)}
+      0.835291% {transform:translate(177.9px,253px) scale(1)}
+      1.435656% {transform:translate(251.6px,253px) scale(1)}
+      1.983816% {transform:translate(282.3px,253px) scale(1)}
+      2.505873% {transform:translate(356px,253px) scale(1)}
+      3.106239% {transform:translate(426.2px,253px) scale(1)}
+      3.602193% {transform:translate(473.8px,253px) scale(1)}
+      4.12425% {transform:translate(547.5px,253px) scale(1)}
+      4.646306% {transform:translate(623.2px,253px) scale(1)}
+      5.533803% {transform:translate(643.7px,253px) scale(1)}
+      6.316889% {transform:translate(741.3px,253px) scale(1)}
+      6.891151% {transform:translate(817.1px,253px) scale(1)}
+      7.413208% {transform:translate(863.6px,253px) scale(1)}
+      7.987471% {transform:translate(928.6px,253px) scale(1)}
+      8.822762% {transform:translate(971.6px,253px) scale(1)}
+      9.971287% {transform:translate(148px,362px) scale(0.53)}
+      10.441138% {transform:translate(148px,362px) scale(0.528);animation-timing-function:steps(28,end)}
+      20.08875% {transform:translate(1212px,362px) scale(0.528)}
+      29.986949% {transform:translate(1212px,362px) scale(0.528);animation-timing-function:steps(28,end)}
+      35.395458% {transform:translate(148px,362px) scale(0.528)}
+      36.831115% {transform:translate(148px,362px) scale(0.528);animation-timing-function:steps(14,end)}
+      41.65492% {transform:translate(680px,362px) scale(0.528)}
+      50.676064% {transform:translate(680px,362px) scale(0.528);animation-timing-function:steps(14,end)}
+      53.380318% {transform:translate(148px,362px) scale(0.528)}
+      54.815975% {transform:translate(148px,362px) scale(0.528);animation-timing-function:steps(19,end)}
+      61.362569% {transform:translate(870px,362px) scale(0.528)}
+      70.696946% {transform:translate(870px,362px) scale(0.528);animation-timing-function:steps(19,end)}
+      74.367006% {transform:translate(148px,362px) scale(0.528)}
+      75.802662% {transform:translate(148px,362px) scale(0.528);animation-timing-function:steps(12,end)}
+      79.937353% {transform:translate(604px,362px) scale(0.528)}
+      88.833203% {transform:translate(604px,362px) scale(0.528);animation-timing-function:steps(12,end)}
+      91.151135% {transform:translate(148px,362px) scale(0.528)}
+      92.586792% {transform:translate(971.6px,253px) scale(1)}
+      92.926129% {transform:translate(928.6px,253px) scale(1)}
+      93.265466% {transform:translate(863.6px,253px) scale(1)}
+      93.604803% {transform:translate(817.1px,253px) scale(1)}
+      93.94414% {transform:translate(741.3px,253px) scale(1)}
+      94.283477% {transform:translate(643.7px,253px) scale(1)}
+      94.622814% {transform:translate(623.2px,253px) scale(1)}
+      94.962151% {transform:translate(547.5px,253px) scale(1)}
+      95.301488% {transform:translate(473.8px,253px) scale(1)}
+      95.640825% {transform:translate(426.2px,253px) scale(1)}
+      95.980162% {transform:translate(356px,253px) scale(1)}
+      96.319499% {transform:translate(282.3px,253px) scale(1)}
+      96.658836% {transform:translate(251.6px,253px) scale(1)}
+      96.998173% {transform:translate(177.9px,253px) scale(1)}
+      97.33751% {transform:translate(90px,253px) scale(1)}
       100% {transform:translate(90px,253px) scale(1)}
     }
   </style>
@@ -283,28 +272,20 @@
       <text fill="#ffe2b3" font-size="63.33" textLength="532" lengthAdjust="spacingAndGlyphs" clip-path="url(#mask-row1_0)">YOLO-Extension</text>
     </g>
   </g>
-  <g data-repo="auto-driving" opacity="0">
-    <g transform="translate(148 362)">
-      <clipPath id="mask-row2_0">
-        <rect class="key" style="--key:row2_0" y="-65" width="456" height="87"/>
-      </clipPath>
-      <text fill="#ffe2b3" font-size="63.33" textLength="456" lengthAdjust="spacingAndGlyphs" clip-path="url(#mask-row2_0)">auto-driving</text>
-    </g>
-  </g>
   <g data-repo="smart-grid-security" opacity="0">
     <g transform="translate(148 362)">
-      <clipPath id="mask-row3_0">
-        <rect class="key" style="--key:row3_0" y="-65" width="722" height="87"/>
+      <clipPath id="mask-row2_0">
+        <rect class="key" style="--key:row2_0" y="-65" width="722" height="87"/>
       </clipPath>
-      <text fill="#ffe2b3" font-size="63.33" textLength="722" lengthAdjust="spacingAndGlyphs" clip-path="url(#mask-row3_0)">smart-grid-security</text>
+      <text fill="#ffe2b3" font-size="63.33" textLength="722" lengthAdjust="spacingAndGlyphs" clip-path="url(#mask-row2_0)">smart-grid-security</text>
     </g>
   </g>
   <g data-repo="dsh-web-tune" opacity="0">
     <g transform="translate(148 362)">
-      <clipPath id="mask-row4_0">
-        <rect class="key" style="--key:row4_0" y="-65" width="456" height="87"/>
+      <clipPath id="mask-row3_0">
+        <rect class="key" style="--key:row3_0" y="-65" width="456" height="87"/>
       </clipPath>
-      <text fill="#ffe2b3" font-size="63.33" textLength="456" lengthAdjust="spacingAndGlyphs" clip-path="url(#mask-row4_0)">dsh-web-tune</text>
+      <text fill="#ffe2b3" font-size="63.33" textLength="456" lengthAdjust="spacingAndGlyphs" clip-path="url(#mask-row3_0)">dsh-web-tune</text>
     </g>
   </g>
   </g>
